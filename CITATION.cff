@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se você usar este software em pesquisa, por favor cite este repositório."
+title: "Triagem semântica para revisão bibliográfica"
+authors:
+  - family-names: "Pereira"
+    given-names: "Carlos Augusto"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-08-31"
+url: "https://github.com/SEU_USUARIO/SEU_REPOSITORIO"
+repository-code: "https://github.com/SEU_USUARIO/SEU_REPOSITORIO"
+license: "MIT"
+abstract: >-
+  Script para triagem semântica de registros bibliográficos em revisão sistemática
+  sobre interoperabilidade de dados em projetos de casco FPSO, com classificação,
+  duplicata, exclusão e exportação em CSV.
+keywords:
+  - bibliographic review
+  - semantic triage
+  - interoperability
+  - literature review
+  - python
