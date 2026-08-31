@@ -79,6 +79,11 @@ A triagem segue uma abordagem semântica baseada em embeddings e similaridade de
 - similaridade semântica em relação ao tema;
 - revisão humana para casos ambíguos.
 
+## Autor e repositório
+
+- Autor principal: Carlos Augusto Pereira
+- Repositório GitHub: `carlospe67/triagem`
+
 ## Citação
 
 Se este código for usado em um artigo ou projeto acadêmico, favor citar o repositório conforme o arquivo `CITATION.cff`.
