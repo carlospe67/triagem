@@ -116,6 +116,17 @@ Pereira, C. A., & Moreira, R. M. (2026). Hull Data Interoperability for FPSO Pro
 
 This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
+## Search strategy and evidence traceability
+
+To support the article and the methodological discussion about query transparency, the project includes a pillar-based search strategy and a reproducibility trail:
+
+- [docs/estrategia_busca_pilares.md](docs/estrategia_busca_pilares.md): structured search logic by research pillar
+- [docs/queries_pilares.csv](docs/queries_pilares.csv): query candidates by pillar and database
+- [docs/Supplementary_Material_S1.md](docs/Supplementary_Material_S1.md): supplementary material with representative query strings, database fields, and screening traceability
+- [triagem_etapa2_resultado.csv](triagem_etapa2_resultado.csv): final triage decisions, reasons, pillars, and justification
+
+This approach keeps the article readable while preserving the full methodological traceability requested by the advisor and by peer reviewers.
+
 ## Academic publication note
 
 The repository was organized to support scholarly reference, reproducibility, and traceability in research articles, technical reports, and systematic review workflows.
