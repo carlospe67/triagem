@@ -1,21 +1,30 @@
 cff-version: 1.2.0
-message: "Se você usar este software em pesquisa, por favor cite este repositório."
-title: "Triagem semântica para revisão bibliográfica"
+message: >-
+  Se você usar este software em pesquisa, por favor cite este repositório como
+  parte do estudo sobre interoperabilidade de dados em projetos FPSO.
+title: "Hull Data Interoperability for FPSO Projects: semantic triage for systematic literature review"
 authors:
   - family-names: "Pereira"
     given-names: "Carlos Augusto"
+  - family-names: "Moreira"
+    given-names: "Roger Matsumoto"
 version: "1.0.0"
 date-released: "2026-08-31"
 url: "https://github.com/carlospe67/triagem"
 repository-code: "https://github.com/carlospe67/triagem"
 license: "MIT"
 abstract: >-
-  Script para triagem semântica de registros bibliográficos em revisão sistemática
-  sobre interoperabilidade de dados em projetos de casco FPSO, com classificação,
-  duplicata, exclusão e exportação em CSV.
+  Workflow em Python para triagem semântica de registros bibliográficos em revisão
+  sistemática sobre interoperabilidade de dados em projetos de casco FPSO,
+  incluindo classificação, detecção de duplicatas, exclusão por critério e exportação
+  para CSV como apoio ao estudo acadêmico.
 keywords:
   - bibliographic review
   - semantic triage
   - interoperability
   - literature review
+  - FPSO
+  - OCX
+  - AVEVA Marine
+  - AVEVA E3D
   - python

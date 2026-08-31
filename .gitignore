@@ -21,3 +21,6 @@ Thumbs.db
 
 # Local data
 *.tmp
+*.docx
+*.doc
+*.pdf
