@@ -13,7 +13,7 @@ This repository contains the computational workflow used to support a systematic
 The project is aligned with the research draft:
 
 - Title: Hull Data Interoperability for FPSO Projects: A Systematic Literature Review on OCX, S3D and AVEVA E3D & AVEVA Marine Integration
-- Authors: Carlos Augusto Pereira and Roger Matsumoto Moreira
+- Authors: Carlos Augusto Pereira (ORCID: https://orcid.org/0000-0002-5943-786X) and Roger Matsumoto Moreira (ORCID: https://orcid.org/0000-0001-6205-1071)
 - Research domain: data interoperability, naval modeling, OCX, STEP AP242, digital thread, and technical traceability
 
 ## Overview

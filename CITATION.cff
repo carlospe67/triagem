@@ -6,8 +6,10 @@ title: "Hull Data Interoperability for FPSO Projects: semantic triage for system
 authors:
   - family-names: "Pereira"
     given-names: "Carlos Augusto"
+    orcid: "https://orcid.org/0000-0002-5943-786X"
   - family-names: "Moreira"
     given-names: "Roger Matsumoto"
+    orcid: "https://orcid.org/0000-0001-6205-1071"
 version: "1.0.0"
 date-released: "2026-08-31"
 url: "https://github.com/carlospe67/triagem"
