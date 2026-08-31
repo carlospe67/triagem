@@ -8,83 +8,83 @@
 
 </div>
 
-Este repositório reúne o código e os insumos de triagem usados para apoiar uma revisão sistemática sobre interoperabilidade de dados em projetos de casco FPSO, com foco em integrações entre SmartMarine 3D, AVEVA Marine, AVEVA E3D, OCX e padrões de troca de informação em engenharia naval e offshore.
+This repository contains the computational workflow used to support a systematic literature review on hull data interoperability in FPSO projects, with emphasis on SmartMarine 3D, AVEVA Marine, AVEVA E3D, OCX, and engineering data exchange standards.
 
-O projeto está alinhado ao rascunho do artigo:
+The project is aligned with the research draft:
 
-- Título: Hull Data Interoperability for FPSO Projects: A Systematic Literature Review on OCX, S3D and AVEVA E3D & AVEVA Marine Integration
-- Autores: Carlos Augusto Pereira e Roger Matsumoto Moreira
-- Área: interoperabilidade de dados, modelagem naval, OCX, STEP AP242, digital thread e rastreabilidade técnica
+- Title: Hull Data Interoperability for FPSO Projects: A Systematic Literature Review on OCX, S3D and AVEVA E3D & AVEVA Marine Integration
+- Authors: Carlos Augusto Pereira and Roger Matsumoto Moreira
+- Research domain: data interoperability, naval modeling, OCX, STEP AP242, digital thread, and technical traceability
 
-## Visão geral
+## Overview
 
-A triagem foi implementada para automatizar a seleção inicial de registros bibliográficos com base em critérios semânticos e regras de exclusão. O fluxo combina:
+The workflow automates the preliminary screening of bibliographic records using semantic similarity and exclusion rules. It combines:
 
-- leitura de arquivo Excel com metadados bibliográficos;
-- detecção de duplicatas por título e DOI;
-- classificação semântica por similaridade com âncoras temáticas;
-- exclusão de registros fora do escopo;
-- exportação de resultado em CSV com decisão, motivo e justificativa.
+- reading a consolidated Excel file with bibliographic metadata;
+- duplicate detection using title and DOI;
+- semantic classification against thematic anchors;
+- exclusion of records outside the research scope;
+- export of results to CSV with decision, reason code, pillars, and justification.
 
-## Objetivo
+## Research objective
 
-O propósito do projeto é apoiar a etapa preliminar de revisão bibliográfica e permitir:
+The repository supports the early stage of a systematic review by enabling:
 
-- redução da carga de revisão manual;
-- critérios padronizados de inclusão e exclusão;
-- rastreabilidade do processo de seleção;
-- reprodutibilidade para análise documental e publicação acadêmica.
+- reduction of manual screening effort;
+- standardized inclusion and exclusion criteria;
+- traceable and reproducible screening decisions;
+- academic reuse of the methodological workflow.
 
-## Estrutura do repositório
+## Repository structure
 
-- `triagem_etapa2_semantica.py`: script principal de triagem;
-- `corpus_consolidado.xlsx`: base bibliográfica de entrada;
-- `triagem_etapa2_resultado.csv`: resultado exportado;
-- `requirements.txt`: dependências do projeto;
-- `CITATION.cff`: metadados de citação;
-- `LICENSE`: licença MIT.
+- `triagem_etapa2_semantica.py`: main processing script;
+- `corpus_consolidado.xlsx`: input bibliographic dataset;
+- `triagem_etapa2_resultado.csv`: exported triage results;
+- `requirements.txt`: project dependencies;
+- `CITATION.cff`: citation metadata;
+- `LICENSE`: MIT license.
 
-## Metodologia resumida
+## Methodology summary
 
-A triagem usa embeddings semânticos e similaridade de cosseno para comparar textos de artigos com âncoras associadas aos pilares temáticos do estudo, incluindo:
+The triage process applies semantic embeddings and cosine similarity to compare article texts with thematic anchors associated with the study, including:
 
-- interoperabilidade de dados;
-- modelagem naval e FPSO;
-- OCX e padrões de troca de informação;
-- digital thread e digital twin;
-- revisão bibliográfica sistemática.
+- data interoperability;
+- naval engineering and FPSO hull design;
+- OCX and neutral exchange standards;
+- digital thread and digital twin concepts;
+- systematic review methodology.
 
-A decisão final considera:
+The final decision incorporates:
 
-- duplicatas;
-- ausência de abstract;
-- termos fora do escopo;
-- aderência semântica ao tema;
-- revisão humana em casos ambíguos.
+- duplicate records;
+- empty abstracts;
+- off-scope terminology;
+- semantic relevance to the research objective;
+- manual review for ambiguous cases.
 
-## Requisitos
+## Requirements
 
 - Python 3.10+
 - pip
-- acesso à internet para baixar o modelo `sentence-transformers` na primeira execução
+- internet access to download the `sentence-transformers` model during the first run
 
-## Instalação
+## Installation
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate   # Linux/macOS
-# ou
+# or
 .venv\Scripts\activate      # Windows PowerShell
 pip install -r requirements.txt
 ```
 
-## Execução
+## Execution
 
 ```bash
 python triagem_etapa2_semantica.py
 ```
 
-O script lê `corpus_consolidado.xlsx` e gera `triagem_etapa2_resultado.csv` com as colunas:
+The script reads `corpus_consolidado.xlsx` and writes `triagem_etapa2_resultado.csv` with the following columns:
 
 - `Key`
 - `DOI`
@@ -94,9 +94,9 @@ O script lê `corpus_consolidado.xlsx` e gera `triagem_etapa2_resultado.csv` com
 - `Prioritario`
 - `Justificativa`
 
-## Dados esperados na entrada
+## Expected input format
 
-O arquivo de entrada deve conter, no mínimo, as colunas:
+The input dataset should contain, at minimum, the following columns:
 
 - `Key`
 - `Title`
@@ -104,18 +104,18 @@ O arquivo de entrada deve conter, no mínimo, as colunas:
 - `DOI`
 - `Manual Tags`
 
-## Como citar
+## Citation
 
-Este repositório foi preparado para uso em pesquisa acadêmica e revisão bibliográfica. O formato formal de citação está disponível em [`CITATION.cff`](CITATION.cff).
+This repository was prepared for academic research and systematic literature review workflows. A formal citation record is available in [`CITATION.cff`](CITATION.cff).
 
-Exemplo em texto:
+Suggested textual citation:
 
 Pereira, C. A., & Moreira, R. M. (2026). Hull Data Interoperability for FPSO Projects: semantic triage for systematic literature review. GitHub. https://github.com/carlospe67/triagem
 
-## Licença
+## License
 
-Este projeto está licenciado sob a licença MIT. Consulte o arquivo [`LICENSE`](LICENSE) para detalhes.
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
-## Observação para publicação acadêmica
+## Academic publication note
 
-O repositório foi organizado para facilitar a referência em artigos, relatórios de pesquisa e trabalhos de revisão sistemática, com documentação suficiente para reuso, rastreabilidade e reprodutibilidade do processo de triagem.
+The repository was organized to support scholarly reference, reproducibility, and traceability in research articles, technical reports, and systematic review workflows.
