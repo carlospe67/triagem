@@ -118,11 +118,9 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 
 ## Search strategy and evidence traceability
 
-To support the article and the methodological discussion about query transparency, the project includes a pillar-based search strategy and a reproducibility trail:
+To support the article and the methodological discussion about query transparency, the project keeps the narrative concise while preserving detailed evidence in a single supplementary document:
 
-- [docs/estrategia_busca_pilares.md](docs/estrategia_busca_pilares.md): structured search logic by research pillar
-- [docs/queries_pilares.csv](docs/queries_pilares.csv): query candidates by pillar and database
-- [docs/Supplementary_Material_S1.md](docs/Supplementary_Material_S1.md): supplementary material with representative query strings, database fields, and screening traceability
+- [docs/Supplementary_Material_S1.md](docs/Supplementary_Material_S1.md): consolidated supplementary material with the full query catalogue by database and pillar, field settings, and screening traceability
 - [triagem_etapa2_resultado.csv](triagem_etapa2_resultado.csv): final triage decisions, reasons, pillars, and justification
 
 This approach keeps the article readable while preserving the full methodological traceability requested by the advisor and by peer reviewers.
