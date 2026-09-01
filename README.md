@@ -8,123 +8,74 @@
 
 </div>
 
-This repository contains the computational workflow used to support a systematic literature review on hull data interoperability in FPSO projects, with emphasis on SmartMarine 3D, AVEVA Marine, AVEVA E3D, OCX, and engineering data exchange standards.
+This repository is the official supplementary material for the article:
 
-The project is aligned with the research draft:
+- Hull Data Interoperability for FPSO Projects: A Systematic Literature Review on OCX, S3D and AVEVA E3D & AVEVA Marine Integration
+- Authors: Carlos Augusto Pereira and Roger Matsumoto Moreira
 
-- Title: Hull Data Interoperability for FPSO Projects: A Systematic Literature Review on OCX, S3D and AVEVA E3D & AVEVA Marine Integration
-- Authors: Carlos Augusto Pereira (ORCID: https://orcid.org/0000-0002-5943-786X) and Roger Matsumoto Moreira (ORCID: https://orcid.org/0000-0001-6205-1071)
-- Research domain: data interoperability, naval modeling, OCX, STEP AP242, digital thread, and technical traceability
+The repository preserves the methodological traceability underpinning the review, including the screening workflow, query catalogue, exclusion criteria, and final triage results. It functions as the companion evidence base for the article and should be treated as the official supplementary record.
 
-## Overview
+## Scope
 
-The workflow automates the preliminary screening of bibliographic records using semantic similarity and exclusion rules. It combines:
+The project addresses hull data interoperability in FPSO projects, with emphasis on:
 
-- reading a consolidated Excel file with bibliographic metadata;
-- duplicate detection using title and DOI;
-- semantic classification against thematic anchors;
-- exclusion of records outside the research scope;
-- export of results to CSV with decision, reason code, pillars, and justification.
-
-## Research objective
-
-The repository supports the early stage of a systematic review by enabling:
-
-- reduction of manual screening effort;
-- standardized inclusion and exclusion criteria;
-- traceable and reproducible screening decisions;
-- academic reuse of the methodological workflow.
+- Smart 3D (S3D)
+- AVEVA Marine
+- AVEVA E3D
+- OCX and related neutral exchange standards
+- digital thread, technical traceability, and data-quality requirements
 
 ## Repository structure
 
-- `triagem_etapa2_semantica.py`: main processing script;
-- `corpus_consolidado.xlsx`: input bibliographic dataset;
-- `triagem_etapa2_resultado.csv`: exported triage results;
-- `requirements.txt`: project dependencies;
-- `CITATION.cff`: citation metadata;
-- `LICENSE`: MIT license.
+- `triagem_etapa2_semantica.py`: semantic screening workflow
+- `corpus_consolidado.xlsx`: bibliographic dataset used as input
+- `triagem_etapa2_resultado.csv`: final triage decisions and reasons
+- `docs/Supplementary_Material_S1.md`: official supplementary material with detailed query strings and traceability
+- `requirements.txt`: Python dependencies
+- `CITATION.cff`: citation metadata
+- `LICENSE`: MIT license
 
-## Methodology summary
+## What the repository contains
 
-The triage process applies semantic embeddings and cosine similarity to compare article texts with thematic anchors associated with the study, including:
+This project keeps the article concise while preserving the full evidence base for scrutiny and reproduction. It includes:
 
-- data interoperability;
-- naval engineering and FPSO hull design;
-- OCX and neutral exchange standards;
-- digital thread and digital twin concepts;
-- systematic review methodology.
+- duplicate detection and record normalization;
+- semantic classification against five thematic pillars;
+- application of explicit exclusion criteria;
+- export of decision logs and justifications;
+- detailed query traceability for each database and pillar.
 
-The final decision incorporates:
+## Methodological note
 
-- duplicate records;
-- empty abstracts;
-- off-scope terminology;
-- semantic relevance to the research objective;
-- manual review for ambiguous cases.
+The article presents the consolidated narrative and findings. The detailed database queries, filters, and screening records are preserved in the supplementary document rather than in the main manuscript, which keeps the paper readable while maintaining methodological transparency and reproducibility.
 
-## Requirements
-
-- Python 3.10+
-- pip
-- internet access to download the `sentence-transformers` model during the first run
-
-## Installation
+## Reproduction
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate   # Linux/macOS
-# or
-.venv\Scripts\activate      # Windows PowerShell
+# Windows PowerShell
+.venv\Scripts\activate
+# Linux/macOS
+# source .venv/bin/activate
+
 pip install -r requirements.txt
-```
-
-## Execution
-
-```bash
 python triagem_etapa2_semantica.py
 ```
 
-The script reads `corpus_consolidado.xlsx` and writes `triagem_etapa2_resultado.csv` with the following columns:
+The script reads `corpus_consolidado.xlsx` and writes `triagem_etapa2_resultado.csv`.
 
-- `Key`
-- `DOI`
-- `Decisao`
-- `Codigo_Motivo`
-- `Pilares`
-- `Prioritario`
-- `Justificativa`
+## Search strategy and traceability
 
-## Expected input format
+The detailed query catalogue, field configurations, and rationale for the five thematic pillars are documented in:
 
-The input dataset should contain, at minimum, the following columns:
+- [docs/Supplementary_Material_S1.md](docs/Supplementary_Material_S1.md)
 
-- `Key`
-- `Title`
-- `Abstract Note`
-- `DOI`
-- `Manual Tags`
+This is the authoritative supplementary record for the search strategy used in the study.
 
 ## Citation
 
-This repository was prepared for academic research and systematic literature review workflows. A formal citation record is available in [`CITATION.cff`](CITATION.cff).
-
-Suggested textual citation:
-
-Pereira, C. A., & Moreira, R. M. (2026). Hull Data Interoperability for FPSO Projects: semantic triage for systematic literature review. GitHub. https://github.com/carlospe67/triagem
+A formal citation record is available in [CITATION.cff](CITATION.cff).
 
 ## License
 
-This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
-
-## Search strategy and evidence traceability
-
-To support the article and the methodological discussion about query transparency, the project keeps the narrative concise while preserving detailed evidence in a single supplementary document:
-
-- [docs/Supplementary_Material_S1.md](docs/Supplementary_Material_S1.md): consolidated supplementary material with the full query catalogue by database and pillar, field settings, and screening traceability
-- [triagem_etapa2_resultado.csv](triagem_etapa2_resultado.csv): final triage decisions, reasons, pillars, and justification
-
-This approach keeps the article readable while preserving the full methodological traceability requested by the advisor and by peer reviewers.
-
-## Academic publication note
-
-The repository was organized to support scholarly reference, reproducibility, and traceability in research articles, technical reports, and systematic review workflows.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.

@@ -1,10 +1,18 @@
 # Supplementary Material S1
 
-## Search strategy and query traceability
+## Purpose
 
-This supplementary material documents the structured search strategy used in the systematic review and the associated query traceability by database and thematic pillar. The review was organised around five thematic pillars: P1 hull/shipbuilding, P2 CAD/BIM/PLM interoperability, P3 OCX/STEP/IFC standards, P4 digital thread and digital twin, and P5 systematic review and state-of-the-art literature.
+This is the official methodological appendix for the article. It records the detailed search strategy, database-specific filters, and query traceability used in the systematic review, while the manuscript preserves the concise narrative of the findings.
 
-The article remains concise and refers to this supplementary material as the authoritative repository record. All detailed query strings, field restrictions, and screening traceability are preserved here to ensure reproducibility and methodological transparency.
+## Thematic structure
+
+The review was structured around five thematic pillars:
+
+- P1: FPSO hull design and naval/offshore engineering
+- P2: CAD/BIM/PLM interoperability and model exchange
+- P3: OCX, STEP, IFC, and related standards
+- P4: digital thread, digital twin, and traceability
+- P5: systematic review and state-of-the-art literature
 
 ## Query catalogue by database and pillar
 
@@ -36,23 +44,21 @@ The article remains concise and refers to this supplementary material as the aut
 | Taylor & Francis | P4 | Digital thread and digital twin | ("Digital Twin" OR "Digital Thread") AND ("shipbuilding" OR "offshore engineering") AND ("lifecycle" OR "traceability") | Abstract/Title/Keywords; Engineering; 2010–2026 | Complementary source |
 | Taylor & Francis | P5 | Systematic review and state-of-the-art | ("systematic review" OR "state of the art") AND ("interoperability" OR "traceability") AND ("offshore" OR "naval" OR "FPSO") | Abstract/Title/Keywords; Engineering; 2010–2026 | Complementary source |
 
-## Screening and traceability rules
+## Screening and traceability
 
 The review followed a reproducible workflow:
 
 1. identification of records across five databases;
-2. deduplication by DOI and title (199 duplicates removed);
+2. deduplication by DOI and title;
 3. semantic screening using sentence-transformers/all-mpnet-base-v2;
 4. inclusion and exclusion according to EX-01 to EX-07;
 5. human review of uncertainty-flagged records;
-6. final traceability preserved in the project repository.
+6. preservation of final decisions in the repository.
 
-## Repository traceability files
+## Repository files
 
-The full methodological package is retained in the project repository and should be considered the definitive record of the search strategy:
+The methodological package is retained in the project repository and should be considered the definitive record of the search strategy:
 
 - [README.md](../README.md)
 - [triagem_etapa2_semantica.py](../triagem_etapa2_semantica.py)
 - [triagem_etapa2_resultado.csv](../triagem_etapa2_resultado.csv)
-
-This material complements, rather than duplicates, the article’s narrative and ensures that the review remains transparent and reproducible.
